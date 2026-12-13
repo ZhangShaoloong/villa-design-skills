@@ -1,0 +1,119 @@
+{
+  "project": "示例 · 别墅化主楼 + 独立配房（16×22）",
+  "disclaimer": "方案级示意 · 非施工图 · 不标管径/坡度 · 不得施工或报建",
+  "note": "坐标为 mm，来自 spec.json；立管/线路为示意推断，非施工定位",
+  "points": [
+    {
+      "floor": "1F",
+      "room": "门厅",
+      "label": "给水总立管 JL-1",
+      "kind": "riser",
+      "x_mm": 6520,
+      "y_mm": 5820
+    },
+    {
+      "floor": "1F",
+      "room": "厨房",
+      "label": "厨房排水立管 PL-1",
+      "kind": "riser",
+      "x_mm": 14180,
+      "y_mm": 11820
+    },
+    {
+      "floor": "1F",
+      "room": "公卫",
+      "label": "卫生间排水立管 PL-2",
+      "kind": "riser",
+      "x_mm": 4720,
+      "y_mm": 8220
+    },
+    {
+      "floor": "1F",
+      "room": "主卫",
+      "label": "卫生间排水立管 PL-3",
+      "kind": "riser",
+      "x_mm": 5020,
+      "y_mm": 13780
+    },
+    {
+      "floor": "1F",
+      "room": "洗衣间",
+      "label": "洗衣机",
+      "kind": "washer",
+      "x_mm": 5364.0,
+      "y_mm": 6848.0
+    },
+    {
+      "floor": "1F",
+      "room": "洗衣间",
+      "label": "地漏",
+      "kind": "drain",
+      "x_mm": 5940.0,
+      "y_mm": 6080.0
+    },
+    {
+      "floor": "1F",
+      "room": "公卫",
+      "label": "坐便器",
+      "kind": "wc",
+      "x_mm": 5004.0,
+      "y_mm": 9680.0
+    },
+    {
+      "floor": "1F",
+      "room": "公卫",
+      "label": "洗脸盆",
+      "kind": "basin",
+      "x_mm": 5796.0,
+      "y_mm": 9680.0
+    },
+    {
+      "floor": "1F",
+      "room": "公卫",
+      "label": "淋浴地漏",
+      "kind": "drain",
+      "x_mm": 5400.0,
+      "y_mm": 8528.0
+    },
+    {
+      "floor": "1F",
+      "room": "主卫",
+      "label": "坐便器",
+      "kind": "wc",
+      "x_mm": 5220.0,
+      "y_mm": 13280.0
+    },
+    {
+      "floor": "1F",
+      "room": "主卫",
+      "label": "洗脸盆",
+      "kind": "basin",
+      "x_mm": 5880.0,
+      "y_mm": 13280.0
+    },
+    {
+      "floor": "1F",
+      "room": "主卫",
+      "label": "淋浴地漏",
+      "kind": "drain",
+      "x_mm": 5550.0,
+      "y_mm": 12128.0
+    },
+    {
+      "floor": "1F",
+      "room": "厨房",
+      "label": "洗涤盆",
+      "kind": "basin",
+      "x_mm": 13536.0,
+      "y_mm": 15152.0
+    },
+    {
+      "floor": "1F",
+      "room": "洗衣间",
+      "label": "热水预留（配置：reserved / balcony）",
+      "kind": "heater",
+      "x_mm": 4824.0,
+      "y_mm": 7328.0
+    }
+  ]
+}

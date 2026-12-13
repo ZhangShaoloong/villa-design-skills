@@ -1,0 +1,20 @@
+{
+  "_comment": "对照 rural-house-2d/examples/demo-villa-15x18/spec.json 的确认快照；正式项目请按实际问答填写，勿照抄。",
+  "water_source": "municipal",
+  "rain_sewer_separate": true,
+  "septic": {
+    "volume_m3": 2.0,
+    "raised_mm": 150,
+    "vent": true,
+    "access": true,
+    "greywater_into_septic": false
+  },
+  "risers_shared": false,
+  "drain_through_bedroom": false,
+  "floor_drain_seal_mm": 50,
+  "bell_trap": false,
+  "hot_water": "reserved",
+  "gas_heater_location": "balcony",
+  "meter_accessible": true,
+  "cross_connection": false
+}
